@@ -2,7 +2,7 @@
 
 Mobil Robotlar dersi proje ödevi. Mars yüzeyinde hareket eden bir rover'ın, LiDAR, IMU ve tekerlek enkoderi kullanarak başlangıç noktasından hedefe güvenli şekilde ulaşmasını 2B olarak simüle eder.
 
-**Öğrenci:** Mustafa Onat | **No:** 22406601035
+
 
 ---
 
